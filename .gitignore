@@ -1,0 +1,7 @@
+data/
+.env
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
