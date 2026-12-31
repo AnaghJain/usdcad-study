@@ -39,6 +39,12 @@ Totals are sums of daily returns, not compounded.
 
 So it would catch a signal of 1% or more most of the time, but often miss a smaller one. With no signal at all, a score of -0.92% or lower came up in 32% of runs, so the real score looks like noise.
 
+## Conclusion
+
+I wanted to know if oil and US interest rates could tell me where USD/CAD goes tomorrow. They couldn't. Oil explained about 11.5% of the move on the same day, but almost none of the next day's. No model beat simply guessing "no change", and both lost money after costs.
+
+My best explanation is that traders react to oil news straight away, so by the end of the day it's already in the price. I didn't test that part directly. The study could also miss a very small effect, and it leaves out Canada's own interest rate, so that's what I'd add next.
+
 ## Limits
 
 - **Canada's interest rate is not included.** Set `USE_CANADA = True` in the notebook to download it and use the Canada-US gap. The results will then change.
