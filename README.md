@@ -37,7 +37,7 @@ Totals are sums of daily returns, not compounded.
 |---|---|---|---|---|---|
 | Times the test beat "no change" | 1% | 13% | 42% | 85% | 100% |
 
-So it would catch a signal of 1% or more most of the time, but often miss a smaller one. With no signal at all, a score of -0.92% or lower came up in 32% of runs, so the real score looks like noise.
+So it would catch a steady signal of 1% or more most of the time, but often miss a smaller one. A signal that comes and goes would be harder to find. With no signal at all, a score of -0.92% or lower came up in 32% of runs, so the real score looks like noise.
 
 ## Conclusion
 
@@ -66,7 +66,7 @@ python get_data.py
 jupyter notebook usdcad.ipynb
 ```
 
-Then choose Run > Run All Cells, which takes a few minutes. Newer data will change the numbers slightly. The tests (`pytest`) use made-up prices and need no key.
+Then choose Run > Run All Cells, which takes a few minutes. Your numbers will not match exactly: Alpha Vantage sent the latest 5,000 days of USD/CAD when checked on 31 December 2026, so the first day moves forward over time. In a rerun that day, cut to the same 22 December end date, the linear model's total after costs was about -36% instead of -33.5%, with the same conclusion. The tests (`pytest`) use made-up prices and need no key.
 
 `study.py` holds the main functions, `charts.py` the charts and `test_study.py` the tests, including checks that no future data is used.
 
